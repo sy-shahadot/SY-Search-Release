@@ -2,7 +2,7 @@
 
 Pick your phone's default digital assistant from inside the app, and start Google Circle to Search on phones where it is missing.
 
-**Latest version:** v1.0.4 · **Android:** 10 or newer · No ads, no tracking, no internet permission.
+**Latest version:** v1.0.12 · **Android:** 10 or newer · No ads, no tracking, internet only for in-app updates.
 
 No root and no PC needed. Shizuku is optional.
 
